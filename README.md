@@ -1,2 +1,2 @@
-# ilk-proje
-proje
+"Bu benimk ilk projem"
+
